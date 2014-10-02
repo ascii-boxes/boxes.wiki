@@ -19,7 +19,7 @@ Note that you can also set the tab stop distance (== how many spaces per tab) us
 
 **Answer:** On Windows, this error message may appear instead of a box when *boxes* is called from vim. This is not a problem of *boxes*. In fact, it's a misleading message from the vim editor which is supposed to tell you that *boxes* is not in your PATH. Solution: Copy *boxes.exe* and *boxes.cfg* to a directory which is in your PATH. (thanks Jeff Lanzarotta, 05-Jul-00)
 
-###Q. 5. Compilation problems?
+###Q. 5. Compilation
 
 **Answer:** The current version includes changes to solve all compilation issues reported to the author. So please check that you are using the most current version. Still, there are many different systems out there, so here's a short list of things to try:
 
