@@ -40,7 +40,8 @@ Basically very simple, but there may be a few pitfalls, so we'll go through each
 3. Open fstab and make sure that the only lines which are not comments are these:<pre>c:/mingw		/mingw
     d:/path/to/boxes	/boxes</pre>Note that the whitespace in this example are tab characters. The
    d:/path/to/boxes is the path where you placed your clone of the boxes repo. Avoid spaces in its path, too.
-4. Create a "MinGW Shell" shortcut somewhere (I chose my desktop). The shortcut invokes the
+4. Add C:\MinGW\bin to your system PATH.
+5. Create a "MinGW Shell" shortcut somewhere (I chose my desktop). The shortcut invokes the
    C:\MinGW\msys\1.0\msys.bat script, which is installed as a component of MSYS; (if you installed to an
    alternative directory, you should adjust the C:\MinGW prefix accordingly). An icon file is provided
    in the same directory, in case you want to set it on the new shortcut.
