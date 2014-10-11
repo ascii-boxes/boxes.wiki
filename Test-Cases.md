@@ -1,5 +1,5 @@
 The boxes sources have a low-tech test suite in the [test](https://github.com/ascii-boxes/boxes/tree/master/test) subdirectory.<br>
-The Travis CI server will execute it in order to make sure that a change did not break the program.
+Travis CI will execute it in order to make sure that a change did not break the program.
 
 Currently, the test suite could use more test cases, so any help with growing the number of tests is highly appreciated.
 
@@ -23,6 +23,7 @@ A test case that tests a successful invocation of boxes looks like this:
     -s 10x4
     :INPUT
     foo
+    :OUTPUT-FILTER
     :EXPECTED
     /********/
     /* foo  */
@@ -37,8 +38,11 @@ A test case that makes sure boxes fails under certain conditions looks like this
     :ARGS
     -f nonexistent
     :INPUT
+    :OUTPUT-FILTER
     :EXPECTED-ERROR 1
     boxes: Couldn't open config file 'nonexistent' for input.
     :EOF
 
 Note that you write `:EXPECTED-ERROR` instead of just `:EXPECTED`, and the expected return code is given after a space (in this example, it is `1`).
+
+The `:OUTPUT-FILTER` section can be used to give a *sed* script which is run on the actual output before comparing it to the expected output. This way, differences in output that occur because of platform differences can be filtered out. The general advice is to leave this section empty unless you are facing a situation where there is no other solution.
