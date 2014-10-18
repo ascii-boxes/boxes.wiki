@@ -1,4 +1,4 @@
-Boxes can run on Windows, including, at the time of this writing, the current Windows 8.1. Boxes is a 32bit application, but it works on 64bit systems, too.
+Boxes was written for UNIX, but it can also run on Windows! Boxes is a 32bit application, but it works on 64bit systems, too. Here's how to build on Windows.
 
 > Special thanks go to Ron Aaron, who provided a specially crafted Makefile for win32 and also created the Windows versions of boxes that have been around to this day.
 
