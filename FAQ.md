@@ -1,1 +1,1 @@
-The FAQ has moved back to it old URL at http://boxes.thomasjensen.com/docs/faq.html.
+The FAQ has moved back to its old URL at http://boxes.thomasjensen.com/docs/faq.html.
